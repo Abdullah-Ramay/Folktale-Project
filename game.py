@@ -93,7 +93,7 @@ def parryJugularShot():
     print()
     print("You turn right into the hallway, with the bot still chasing after you")
     stamina = stamina - 8
-    health = health - 30
+    health = health - 35
     scene = "hallway with chase"
 
 def dodge():
@@ -123,14 +123,14 @@ def run_after_dodge():
     print()
     print("You make a sharp right turn into the hallway")
     print("Its still close behind")
-    stamina = stamina - 6
+    stamina = stamina - 10
     scene = "hallway with chase"
 
 def hold_him_off():
     global scene, stamina, health
     print("You manage to hold your ground")
     print()
-    stamina = stamina - 30
+    stamina = stamina - 35
     health = health - 5
     print("It isnt easy fighting off a massive lump of metal")
     print("You manage to find a narrow opening to run for it")
@@ -143,7 +143,7 @@ def wire_pulled():
     global scene, health, stamina
     print("A flash of light encompasses the scene.")
     print("You feel a hot stinging on your left hand.")
-    health = health - 20
+    health = health - 30
     print()
     print("The robot staggers, stunned.")
     print("Do you take advantage of your adversaries weakness, or do you use this to escape.")
@@ -164,7 +164,7 @@ def take_advantage():
     print("He staggers onto his side.")
     print("You run like youve never ran before.")
     print("You turn right into the hallway.")
-    stamina = stamina - 10
+    stamina = stamina - 15
     scene = "hallway with chase"
 
 def play_dead():
